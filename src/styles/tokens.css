@@ -1,0 +1,26 @@
+:root {
+  --ink: #0b0f0c;
+  --ink-raised: #101713;
+  --surface: #131b15;
+  --surface-deep: #0e1510;
+  --green: #a9d18e;
+  --green-bright: #c4e6a3;
+  --green-deep: #1d3a2a;
+  --green-soft: rgba(169, 209, 142, 0.11);
+
+  --white: #f5f4ed;
+  --sand: #e6e4d9;
+  --muted: rgba(245, 244, 237, 0.62);
+  --faint: rgba(245, 244, 237, 0.38);
+  --line: rgba(230, 228, 217, 0.14);
+  --line-strong: rgba(230, 228, 217, 0.26);
+
+  --font-sans: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --gutter: clamp(20px, 4.4vw, 80px);
+  --section-y: clamp(90px, 11vw, 170px);
+  --radius: 2px;
+}
